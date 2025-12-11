@@ -10,7 +10,7 @@ This project demonstrates practical IT helpdesk skills by configuring **Microsof
 - Document the workflow as a helpdesk knowledge base entry.
 
 ## Steps & Configurations
-1. **Created a subfolder named `MS Security`** under the Inbox.
+### 1. **Created a subfolder named `MS Security`** under the Inbox.
    - Right-clicked on a Microsoft Security email.
    - Opened **Rules** and created a new rule to move all emails from similar addresses into the `MS Security` folder.
    - Verified that emails were correctly moved.
@@ -27,7 +27,7 @@ This project demonstrates practical IT helpdesk skills by configuring **Microsof
 <img width="1906" height="934" alt="Image" src="https://github.com/user-attachments/assets/60c2e388-974b-4ef8-9011-ada39c443c26" />
 
 ---
-2. **Created another subfolder named `IT Support`.**
+### 2. **Created another subfolder named `IT Support`.**
    - Opened **Settings → Rules**.
    - Created a new rule named **IT email stack**.
    - Configured the rule to move all emails from `itsupport@mar101.onmicrosoft.com` into the `IT Support` folder.
