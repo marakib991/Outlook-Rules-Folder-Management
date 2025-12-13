@@ -10,7 +10,7 @@ This project demonstrates practical IT helpdesk skills by configuring **Microsof
 - Document the workflow as a helpdesk knowledge base entry.
 
 ## Steps & Configurations
-### 1. **Created a subfolder named `MS Security`** under the Inbox.
+### 1. **Created a subfolder named `MS Security`** under the Inbox:
    - Right-clicked on a Microsoft Security email.
    - Opened **Rules** and created a new rule to move all emails from similar addresses into the `MS Security` folder.
    - Verified that emails were correctly moved.
@@ -27,7 +27,7 @@ This project demonstrates practical IT helpdesk skills by configuring **Microsof
 <img width="1906" height="934" alt="Image" src="https://github.com/user-attachments/assets/60c2e388-974b-4ef8-9011-ada39c443c26" />
 
 ---
-### 2. **Created another subfolder named `IT Support`.**
+### 2. **Created another subfolder named `IT Support`**:
    - Opened **Settings → Rules**.
    - Created a new rule named **IT email stack**.
    - Configured the rule to move all emails from `itsupport@mar101.onmicrosoft.com` into the `IT Support` folder.
@@ -53,5 +53,30 @@ This project demonstrates practical IT helpdesk skills by configuring **Microsof
 <img width="1906" height="934" alt="Image" src="https://github.com/user-attachments/assets/c5595211-8a0f-4b29-ae40-2db8d56cdbb5" />
 <img width="1906" height="934" alt="Image" src="https://github.com/user-attachments/assets/b2898e3b-7d90-4f15-bad2-ec70ba823453" />
 <img width="1906" height="934" alt="Image" src="https://github.com/user-attachments/assets/3f5f32f5-1ff1-4b22-886d-b780346f92ee" />
+
+---
+
+### 3. Added Email Signature:
+
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/c90dc19c-4a7f-4bd5-a413-d9c71cfa8c57" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/7ce35f79-076a-4092-b167-f36f45dfb921" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/a1dc3497-9cae-48d6-89b0-a12e6ba81d78" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/2e26368d-a275-44b8-a2da-7bc88c61a08c" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/11695cd6-411f-48b6-ba1c-17c7286657e0" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/2b8a2a73-a6fd-4098-a22d-21307d3ec69e" />
+
+---
+
+### 5. Sent a scheduled email with the confidential policy included: 
+Schedule the time of delivery using **Viva Insights** and set the privacy to **Confidential** _(all employees)_.
+
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/d9554871-385b-451d-81dc-34b0901df7e6" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/da717767-ff97-4641-bf78-99da3028b0da" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/84acb9eb-4db9-4a66-b5f2-fe4025c80b48" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/5a8f7ef7-3628-48e4-bd65-2c66e6b0cff1" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/235f7e4d-63cf-4f66-8874-c0ed5ab35088" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/e9da4c97-6a11-45d6-ac78-117d33df931f" />
+<img width="1902" height="926" alt="Image" src="https://github.com/user-attachments/assets/0abae490-cb94-4c73-895a-137cbc55b2ed" />
+<img width="1899" height="915" alt="Image" src="https://github.com/user-attachments/assets/7a109a25-0ee3-4d18-a779-8ae6e033dd30" />
 
 ---
